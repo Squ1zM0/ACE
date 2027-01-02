@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="994" viewBox="0 0 1200 994" role="img" aria-label="ACE vision — native Blood kernel and operating system first, Bloodline catalog live with 549 Listed projects, not production ready, seL4 remains the shipped kernel">
+<defs><style>
+text{font-family:Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.k{font-size:14px;font-weight:700;letter-spacing:4px;fill:#c0c0c0}
+.idx{font-size:13px;font-weight:700;letter-spacing:3px;fill:#9b111e}
+.lab{font-size:12px;font-weight:700;letter-spacing:3px;fill:#9a9a9a}
+.rail{fill:none;stroke:#7d1220;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.port{fill:#050505;stroke:#9b111e;stroke-width:2}
+.ekg-base{fill:none;stroke:#7d1220;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:.6}
+.ekg-trace{fill:none;stroke:#9b111e;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:150 850;animation:ekgtravel 6s linear infinite}
+@keyframes ekgtravel{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
+.ekg-echo{fill:none;stroke:#9b111e;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:.32;stroke-dasharray:110 890;animation:ekgecho 6s linear infinite}
+@keyframes ekgecho{from{stroke-dashoffset:1180}to{stroke-dashoffset:180}}
+.flow{fill:none;stroke:#7d1220;stroke-width:2;stroke-linecap:round;stroke-dasharray:3 9;animation:dash 1.2s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-24}}
+.blink{animation:blink 1.2s steps(1) infinite}
+@keyframes blink{0%,55%{opacity:1}56%,100%{opacity:0}}
+.pool-sheen{fill:none;stroke:#9b111e;stroke-width:2;stroke-linecap:round;stroke-dasharray:90 910;animation:poolsheen 6s linear infinite}
+@keyframes poolsheen{0%,86%{stroke-dashoffset:1000;opacity:0}92%{opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@media(prefers-reduced-motion:reduce){.ekg-trace,.ekg-echo,.flow,.blink,.pool-sheen{animation:none}.ekg-trace{stroke-dasharray:none}.ekg-echo{display:none}.pool-sheen{stroke-dasharray:none;opacity:.5}}
+</style>
+<linearGradient id="drop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d1220"/><stop offset=".55" stop-color="#4d0810"/><stop offset="1" stop-color="#1c0307"/></linearGradient>
+</defs>
+<rect width="1200" height="994" rx="20" fill="#050505"/>
+<rect x="1" y="1" width="1198" height="992" rx="19" fill="none" stroke="#2a2a2e"/>
+
+<path class="ekg-base" d="M64 36 H128 Q140 25 152 36 H176 L184 42 L196 8 L208 54 L218 36 H242 Q258 21 274 36 H332 H396 Q408 25 420 36 H444 L452 42 L464 8 L476 54 L486 36 H510 Q526 21 542 36 H600 H664 Q676 25 688 36 H712 L720 42 L732 8 L744 54 L754 36 H778 Q794 21 810 36 H868 H932 Q944 25 956 36 H980 L988 42 L1000 8 L1012 54 L1022 36 H1046 Q1062 21 1078 36 H1136"/>
+<path class="ekg-echo" pathLength="1000" d="M64 36 H128 Q140 25 152 36 H176 L184 42 L196 8 L208 54 L218 36 H242 Q258 21 274 36 H332 H396 Q408 25 420 36 H444 L452 42 L464 8 L476 54 L486 36 H510 Q526 21 542 36 H600 H664 Q676 25 688 36 H712 L720 42 L732 8 L744 54 L754 36 H778 Q794 21 810 36 H868 H932 Q944 25 956 36 H980 L988 42 L1000 8 L1012 54 L1022 36 H1046 Q1062 21 1078 36 H1136"/>
+<path class="ekg-trace" pathLength="1000" d="M64 36 H128 Q140 25 152 36 H176 L184 42 L196 8 L208 54 L218 36 H242 Q258 21 274 36 H332 H396 Q408 25 420 36 H444 L452 42 L464 8 L476 54 L486 36 H510 Q526 21 542 36 H600 H664 Q676 25 688 36 H712 L720 42 L732 8 L744 54 L754 36 H778 Q794 21 810 36 H868 H932 Q944 25 956 36 H980 L988 42 L1000 8 L1012 54 L1022 36 H1046 Q1062 21 1078 36 H1136"/>
+<circle class="port" cx="64" cy="36" r="5"/><circle class="port" cx="1136" cy="36" r="5"/>
+<circle cx="64" cy="36" r="3" fill="#9b111e"><animate attributeName="r" values="5;2.5;5" keyTimes="0;.5;1" dur="6s" repeatCount="indefinite"/></circle>
+<ellipse rx="7" ry="4.5" fill="#9b111e"><animateMotion dur="6s" repeatCount="indefinite" rotate="auto" path="M64 36 H128 Q140 25 152 36 H176 L184 42 L196 8 L208 54 L218 36 H242 Q258 21 274 36 H332 H396 Q408 25 420 36 H444 L452 42 L464 8 L476 54 L486 36 H510 Q526 21 542 36 H600 H664 Q676 25 688 36 H712 L720 42 L732 8 L744 54 L754 36 H778 Q794 21 810 36 H868 H932 Q944 25 956 36 H980 L988 42 L1000 8 L1012 54 L1022 36 H1046 Q1062 21 1078 36 H1136"/><animate attributeName="rx" values="7;9.5;7;9.5;7;9.5;7;9.5;7" keyTimes="0;.12;.25;.37;.5;.62;.75;.87;1" dur="6s" repeatCount="indefinite"/><animate attributeName="ry" values="4.5;3;4.5;3;4.5;3;4.5;3;4.5" keyTimes="0;.12;.25;.37;.5;.62;.75;.87;1" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.04;.96;1" dur="6s" repeatCount="indefinite"/></ellipse>
+<text x="64" y="86" class="k">VISION · NATIVE BLOOD FIRST</text>
+<text x="1136" y="86" text-anchor="end" class="idx">01 · OVERVIEW</text>
+<line x1="64" y1="106" x2="1136" y2="106" stroke="#2a2a2e"/>
+<rect x="64" y="130" width="1072" height="456" rx="16" fill="#0a0a0b" stroke="#2a2a2e"/>
+<text x="104" y="178" class="idx">01 · MAIN GOAL</text>
+<text x="104" y="230" font-size="33" font-weight="700" fill="#e8e8ea">The main goal of ACE is a completely</text>
+<text x="104" y="276" font-size="33" font-weight="700" fill="#e8e8ea">native Blood kernel and a completely</text>
+<text x="104" y="322" font-size="33" font-weight="700" fill="#e8e8ea">native Blood operating system.</text>
+<text x="104" y="376" font-size="21" fill="#c0c0c0">Blood is not only the language the OS is written in;</text>
+<text x="104" y="410" font-size="21" fill="#c0c0c0">it is the native application model itself.</text>
+<text x="104" y="456" font-size="21" fill="#c0c0c0">A native ACE application is a Blood capability domain</text>
+<text x="104" y="490" font-size="21" fill="#c0c0c0">that declares its authority in a manifest, is composed</text>
+<text x="104" y="524" font-size="21" fill="#c0c0c0">through recipes and the capability graph, and receives</text>
+<text x="104" y="558" font-size="21" fill="#c0c0c0">only the badged sessions it is granted.</text>
+<line x1="760" y1="170" x2="760" y2="498" stroke="#2a2a2e"/>
+<text x="792" y="178" class="lab">THE STACK, ALL BLOOD</text>
+<rect x="792" y="196" width="312" height="88" rx="16" fill="#0a0a0b" stroke="#2a2a2e"/><text x="824" y="234" font-size="17" font-weight="700" letter-spacing="2" fill="#e8e8ea">APPLICATIONS</text><text x="824" y="260" font-size="14" fill="#9a9a9a">capability domains · recipes</text><rect x="792" y="300" width="312" height="88" rx="16" fill="#0a0a0b" stroke="#2a2a2e"/><text x="824" y="338" font-size="17" font-weight="700" letter-spacing="2" fill="#e8e8ea">OPERATING SYSTEM</text><text x="824" y="364" font-size="14" fill="#9a9a9a">capability graph · consent</text><rect x="792" y="404" width="312" height="88" rx="16" fill="#0a0506" stroke="#7d1220"/><text x="824" y="442" font-size="17" font-weight="700" letter-spacing="2" fill="#e8e8ea">KERNEL</text><text x="824" y="468" font-size="14" fill="#9a9a9a">Blood · measured gates</text>
+<path class="flow" d="M776 240 V452"/>
+<circle r="3.5" fill="#9b111e"><animateMotion dur="6s" begin="0s" repeatCount="indefinite" path="M776 452 V240"/><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.1;.9;1" dur="6s" begin="0s" repeatCount="indefinite"/></circle>
+<rect x="64" y="610" width="520" height="232" rx="16" fill="#0a0a0b" stroke="#2a2a2e"/>
+<text x="96" y="654" class="idx">02 · THE BLOODLINE</text>
+<text x="96" y="698" font-size="20" fill="#c0c0c0">ACE is a living environment where</text>
+<text x="96" y="730" font-size="20" fill="#c0c0c0">community Blood projects are listed</text>
+<text x="96" y="762" font-size="20" fill="#c0c0c0">in the registry, in their own repos,</text>
+<text x="96" y="794" font-size="20" fill="#c0c0c0">becoming native capabilities and</text>
+<text x="96" y="826" font-size="20" fill="#c0c0c0">recipes that other projects compose.</text>
+<rect x="616" y="610" width="520" height="232" rx="16" fill="#0a0a0b" stroke="#2a2a2e"/>
+<text x="648" y="654" class="idx">03 · LIMITS, PLAINLY</text>
+<text x="648" y="698" font-size="20" fill="#c0c0c0">Bloodline catalog live: 549 Listed.</text>
+<text x="648" y="730" font-size="20" fill="#c0c0c0">Pull tiers, SDK, publisher trust,</text>
+<text x="648" y="762" font-size="20" fill="#c0c0c0">and production signing custody</text>
+<text x="648" y="794" font-size="20" fill="#c0c0c0">still being built.</text>
+<text x="648" y="826" font-size="20" fill="#c0c0c0">ACE is not production ready.</text>
+<rect x="64" y="866" width="1072" height="96" rx="16" fill="#0a0506" stroke="#7d1220"/>
+<text x="104" y="908" font-size="19" font-weight="650" fill="#e8e8ea">ACE proves the model in its shipped Blood domains and in a native sample app</text>
+<text x="104" y="938" font-size="19" font-weight="650" fill="#e8e8ea">in its own protection domain. seL4 remains the shipped kernel for now.</text>
+<path class="rail" d="M1136 36 H1168"/>
+<path d="M1142 983 C1144 978 1152 977 1157 980 C1161 976 1167 978 1172 979 C1178 975 1187 977 1190 981 C1196 983 1194 987 1187 987 C1182 990 1175 987 1169 988 C1162 991 1155 988 1150 988 C1144 988 1140 986 1142 983 Z" fill="#7d1220" opacity=".55"/>
+<ellipse cx="1168" cy="982" rx="6" ry="2" fill="none" stroke="#9b111e" stroke-width="1.5" opacity="0"><animate attributeName="rx" values="4;4;15;20" keyTimes="0;.92;.97;1" dur="6s" repeatCount="indefinite"/><animate attributeName="ry" values="2;2;6;7" keyTimes="0;.92;.97;1" dur="6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;.85;0" keyTimes="0;.92;.95;1" dur="6s" repeatCount="indefinite"/></ellipse>
+<path class="pool-sheen" pathLength="1000" d="M1150 980 C1160 978 1178 979 1188 981"/>
+<circle cx="1168" cy="36" r="3" fill="#9b111e"><animate attributeName="r" values="3;6.5;3" keyTimes="0;.55;1" dur="6s" repeatCount="indefinite"/></circle>
+<g opacity="0"><animate attributeName="opacity" values="0;1;1;1;0" keyTimes="0;.12;.68;.92;1" dur="6s" repeatCount="indefinite"/>
+<animateTransform attributeName="transform" type="translate" values="1168 44;1168 48;1168 60;1168 976;1168 980" keyTimes="0;.55;.68;.92;1" calcMode="spline" keySplines=".42 0 .58 1;.42 0 .58 1;.333 0 .667 .333;.42 0 .58 1" dur="6s" repeatCount="indefinite"/>
+<g><animateTransform attributeName="transform" type="scale" values=".25 .25;1 1;.78 1.5;.9 1.1;.86 1.18;.8 1.3;.76 1.4;.72 1.48;1.5 .3" keyTimes="0;.55;.68;.74;.8;.86;.89;.92;1" dur="6s" repeatCount="indefinite"/>
+<path d="M0 -11 C4 -3 8 3 8 8 a8 8 0 1 1 -16 0 C-8 3 -4 -3 0 -11 Z" fill="url(#drop)" stroke="#9b111e" stroke-width="1"/></g></g>
+</svg>
